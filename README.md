@@ -8,7 +8,9 @@ The framework combines both traditional machine learning algorithms — Logistic
 
 Data Preprocessing:
 
-Replaced invalid negative Total Harmonic Distortion (THD) values with zero for physical correctness, detected and capped outliers using the Interquartile Range (IQR) method. Encoded categorical features and normalized all numeric attributes using Z-score standardization.
+* Replaced invalid negative Total Harmonic Distortion (THD) values with zero for physical correctness.
+* Detected and capped outliers using the Interquartile Range (IQR) method. 
+* Encoded categorical features and normalized all numeric attributes using Z-score standardization.
 
 Feature Selection: Retained essential electrical and DWT-based features such as RMS Voltage, Peak Voltage, THD, and Signal-to-Noise Ratio (SNR).
 
